@@ -1,0 +1,172 @@
+{
+  "name": "Mr-P0tat00（简体中文）",
+  "description": "适用于 iOS 27 的 jinsb 自定义插件。",
+  "packages": [
+    {
+      "id": "com.mrp0tat00.cask3.discord",
+      "name": "滚动动画 · Cask 3 (Discord)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 Discord 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.hammerandchisel.discord",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.discord-1.3.1.json",
+      "sha256": "0dbb285e3c7eea271d812ef812c59995dfa8ade6a6d576281670979743d02021",
+      "size": 7007
+    },
+    {
+      "id": "com.mrp0tat00.cask3.facebook",
+      "name": "滚动动画 · Cask 3 (Facebook)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 Facebook 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.facebook.Facebook",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.facebook-1.3.1.json",
+      "sha256": "442d685ca74e93239a4001408ed4a17ee6064698fb6ccb51bd03b614d8047bfe",
+      "size": 7004
+    },
+    {
+      "id": "com.mrp0tat00.cask3.instagram",
+      "name": "滚动动画 · Cask 3 (Instagram)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 Instagram 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.burbn.instagram",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.instagram-1.3.1.json",
+      "sha256": "7018dfe68e981d9fefcbcb3b85534981482f3cfdec3f61c27fa5ab5cd9982438",
+      "size": 7005
+    },
+    {
+      "id": "com.mrp0tat00.cask3.reddit",
+      "name": "滚动动画 · Cask 3 (Reddit)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 Reddit 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.reddit.Reddit",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.reddit-1.3.1.json",
+      "sha256": "9ebe9c5b2eb1d14016d08126970af5192364d152379bda010a2e61809bc404c5",
+      "size": 6994
+    },
+    {
+      "id": "com.mrp0tat00.cask3.spotify",
+      "name": "滚动动画 · Cask 3 (Spotify)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 Spotify 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.spotify.client",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.spotify-1.3.1.json",
+      "sha256": "c6eee692d55502c7d8451a62ff7b6c3d8c8e569cc9b839f3ec1cf94c157133eb",
+      "size": 6998
+    },
+    {
+      "id": "com.mrp0tat00.cask3.telegram",
+      "name": "滚动动画 · Cask 3 (Telegram)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 Telegram 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "ph.telegra.Telegraph",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.telegram-1.3.1.json",
+      "sha256": "88bda6d6f46d592bc1e3fc9d33da075b70222a00b56dd3256c7829f02965f86e",
+      "size": 7003
+    },
+    {
+      "id": "com.mrp0tat00.cask3.tiktok",
+      "name": "滚动动画 · Cask 3 (TikTok)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 TikTok 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.ss.iphone.ugc.Ame",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.tiktok-1.3.1.json",
+      "sha256": "5a2de5277b0e937cde6908f1ea18c1b2d3a16524ee31c11e2b7801099ed7b235",
+      "size": 6998
+    },
+    {
+      "id": "com.mrp0tat00.cask3.whatsapp",
+      "name": "滚动动画 · Cask 3 (WhatsApp)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 WhatsApp 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "net.whatsapp.WhatsApp",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.whatsapp-1.3.1.json",
+      "sha256": "9382d36175fdc12aa7f270b26439b4b28e9e7bf6e9e9170949b60e7cdd8d13dd",
+      "size": 7004
+    },
+    {
+      "id": "com.mrp0tat00.cask3.x",
+      "name": "滚动动画 · Cask 3 (X)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 X 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.atebits.Tweetie2",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.x-1.3.1.json",
+      "sha256": "3a2dec639f41b00701eddade2d1458262b836ccaaf23a7b662f38f6812955cd6",
+      "size": 6982
+    },
+    {
+      "id": "com.mrp0tat00.cask3.youtube",
+      "name": "滚动动画 · Cask 3 (YouTube)",
+      "version": "1.3.1",
+      "author": "Mr-P0tat00",
+      "description": "在 YouTube 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
+      "section": "Cask 3（应用）",
+      "app": "com.google.ios.youtube",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.cask3.youtube-1.3.1.json",
+      "sha256": "18706214cce42e3716cfc10c2c4ab62ba892264d71dad45ee453efeb5173e5b0",
+      "size": 7002
+    },
+    {
+      "id": "com.34306.duobar",
+      "name": "三合一状态栏 · DuoBar",
+      "version": "2.0-beta.1.1",
+      "author": "34306",
+      "description": "iPhone Duo 风格的圆形电池、Wi-Fi、蜂窝网络及飞行模式综合指示器。",
+      "section": "状态栏",
+      "only": "bar",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.34306.duobar-2.0-beta.1.1.json",
+      "sha256": "3ba59bd6f258bb01c3bbba8df26b46b54fc2c1352166aab2dce315e90f4e26bb",
+      "size": 15324
+    },
+    {
+      "id": "com.mrp0tat00.gravitylite",
+      "name": "重力图标精简版 · Gravity Lite",
+      "version": "1.1.1",
+      "author": "Mr-P0tat00",
+      "description": "倾斜手机时，桌面图标会下落、弹跳、滑动。移植自 Julio Verne 的 Gravity。",
+      "section": "桌面",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.gravitylite-1.1.1.json",
+      "sha256": "5d387e032e582999d99feb4ddce671ebe7a6d731b3d68fd5563b2072ab9801d1",
+      "size": 14040
+    },
+    {
+      "id": "com.mrp0tat00.iconradius",
+      "name": "桌面图标圆角 · IconRadius",
+      "version": "1.0.1",
+      "author": "Mr-P0tat00",
+      "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。",
+      "section": "桌面",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.iconradius-1.0.1.json",
+      "sha256": "273631fe6332756ec2b2ce57dadec428cb19d03ecc0a34edb5d9fc071dd30c4d",
+      "size": 4425
+    },
+    {
+      "id": "com.mrp0tat00.timemover",
+      "name": "锁屏时钟位置 · TimeMover",
+      "version": "1.0.1",
+      "author": "Mr-P0tat00",
+      "description": "自由移动、缩放并调整锁屏时钟。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.mrp0tat00.timemover-1.0.1.json",
+      "sha256": "0e5290d1aefe8943dadc674193e733de0e59e3311d953372b562d3c59eca03a9",
+      "size": 3860
+    }
+  ],
+  "icon": "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/icon.png"
+}

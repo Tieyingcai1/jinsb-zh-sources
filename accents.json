@@ -1,0 +1,36 @@
+{
+  "name": "SpringBoard 外观点缀（简体中文）",
+  "description": "桌面角标及状态栏外观微调。",
+  "packages": [
+    {
+      "id": "springboardaccents.badgetint",
+      "name": "通知角标改色 · Badge Tint",
+      "version": "0.2.1.1",
+      "description": "更改主屏幕应用通知角标的背景颜色。",
+      "section": "桌面",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/springboardaccents.badgetint-0.2.1.1.json",
+      "sha256": "29751593af3b2970530159faa102947f44d076d19b41c2b0f58dcd391de607ca",
+      "size": 6947
+    },
+    {
+      "id": "springboardaccents.lowbatteryclock",
+      "name": "低电量时钟 · Low Battery Clock",
+      "version": "0.1.1.1",
+      "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。",
+      "section": "状态栏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/springboardaccents.lowbatteryclock-0.1.1.1.json",
+      "sha256": "c75f8fc982aa41dee3b1f492ea1ba606efa183f92e5d5a7bf67c344f363a3578",
+      "size": 4108
+    },
+    {
+      "id": "springboardaccents.quietbar",
+      "name": "状态栏信号淡化 · Quiet Bar",
+      "version": "0.1.1.1",
+      "description": "降低状态栏 Wi-Fi 及蜂窝信号指示器的不透明度。",
+      "section": "状态栏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/springboardaccents.quietbar-0.1.1.1.json",
+      "sha256": "0e47fe327c73683bdb88f28136a392bfe851c67888e5e15ed5bbc5f415fbc288",
+      "size": 2391
+    }
+  ]
+}

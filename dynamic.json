@@ -1,0 +1,17 @@
+{
+  "name": "灵动岛地形纹理（简体中文）",
+  "description": "灵动岛地形线条、透明玻璃及流光主题。",
+  "packages": [
+    {
+      "id": "com.local.islandbreath",
+      "name": "灵动岛地形纹理 · Island Topo",
+      "version": "4.3.1",
+      "author": "me",
+      "section": "灵动岛",
+      "description": "在灵动岛显示地形线条，支持多种主题；以当前设置实际提供的主题为准。",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.local.islandbreath-4.3.1.json",
+      "sha256": "f7ad7f6bd442b8781551a9811b6601e58205655af605d75dd05668ca506ddd9a",
+      "size": 248929
+    }
+  ]
+}
