@@ -9,3 +9,4 @@
 - [hvrizxn：Hvrizxn（简体中文）](https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/hvrizxn.json)（1 个插件）— [原源](https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json)
 - [accents：SpringBoard 外观点缀（简体中文）](https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/accents.json)（3 个插件）— [原源](https://xnucade.github.io/springboard-accents/repo.json)
 - [dynamic：灵动岛地形纹理（简体中文）](https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/dynamic.json)（1 个插件）— [原源](https://raze-ux.github.io/dynamic/repo.json)
+- [skylo：Skylo（简体中文）](https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json)（6 个插件）— [原源](https://jinsb.mommy.wiki/)

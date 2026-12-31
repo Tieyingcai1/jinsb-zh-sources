@@ -1,0 +1,79 @@
+{
+  "name": "Skylo（简体中文）",
+  "description": "透明 Dock、三行锁屏时钟、桌面网格、可爱电池、轻量 Atria 和正在播放。",
+  "packages": [
+    {
+      "id": "com.skylo.atrialite",
+      "name": "桌面布局增强精简版 · Atria Lite",
+      "version": "0.4.1",
+      "author": "Skylo",
+      "description": "低延迟桌面布局自定义：列数、行数、图标大小、边距、Dock、应用名称以及带天气的问候语。受 ren7995 的 Atria 启发。",
+      "section": "桌面",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.skylo.atrialite-0.4.1.json",
+      "sha256": "cd370e2fbc9de12b4f3c93fd72419f3143e4b2450a37c17c14ff3643ea4382af",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.atrialite.png",
+      "size": 22304
+    },
+    {
+      "id": "com.skylo.batterybuddy",
+      "name": "可爱电池表情 · BatteryBuddy",
+      "version": "0.2.1",
+      "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
+      "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。",
+      "section": "状态栏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.skylo.batterybuddy-0.2.1.json",
+      "sha256": "08583950db6f4e2876b51fbfb5d17f370f1535e9d44067f4a385e2d6e1fb9e77",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.batterybuddy.png",
+      "size": 14822
+    },
+    {
+      "id": "com.34306.cleardock",
+      "name": "透明 Dock · ClearDock",
+      "version": "1.2.1",
+      "author": "34306",
+      "description": "移除 Dock 后方的玻璃背景，使图标直接显示在壁纸上。",
+      "section": "Dock",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.34306.cleardock-1.2.1.json",
+      "sha256": "295c72562a3efd13aa6d316c0696ce6591096e36192ad3e01495dbb4ab82a964",
+      "icon": "https://jinsb.mommy.wiki/icons/com.34306.cleardock.png",
+      "size": 3044
+    },
+    {
+      "id": "com.skylo.gridsize",
+      "name": "桌面网格大小 · GridSize",
+      "version": "0.3.1",
+      "author": "Skylo",
+      "description": "设置主屏幕图标的列数、行数及大小。",
+      "section": "桌面",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.skylo.gridsize-0.3.1.json",
+      "sha256": "3e5e0b7e74808f62a3b2b3ccf8bbee96ce245c14f611100b63dacc43cbbee84a",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.gridsize.png",
+      "size": 7836
+    },
+    {
+      "id": "com.skylo.lunajin",
+      "name": "三行锁屏时钟 · Lunajin",
+      "version": "0.2.1",
+      "author": "Skylo",
+      "description": "紧凑的锁屏时钟：分别显示日期、时间及电量。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.skylo.lunajin-0.2.1.json",
+      "sha256": "d0f5ba40cf462310fcfdfe6add338b79d0cf529fcc4aaaf31dc5d0deb77b4536",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.lunajin.png",
+      "size": 8098
+    },
+    {
+      "id": "com.skylo.nowplaying",
+      "name": "正在播放 · Now Playing",
+      "version": "0.3.1",
+      "author": "Skylo",
+      "description": "在桌面第一页底部显示正在播放的歌曲封面、标题、艺人、时间及控制按钮；没有播放内容时隐藏。",
+      "section": "桌面",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/com.skylo.nowplaying-0.3.1.json",
+      "sha256": "d3b9864af9705c048627081045ee459af45dcdc4acfdc318fdf987017a81954a",
+      "icon": "https://jinsb.mommy.wiki/icons/com.skylo.nowplaying.png",
+      "size": 19462
+    }
+  ],
+  "icon": "https://jinsb.mommy.wiki/icon.png"
+}
