@@ -1,0 +1,19 @@
+{
+  "name": "PullOver Pro 重力切边独立源",
+  "description": "仅包含侧边悬浮应用重力切边测试版；保留原插件 ID 和设置。GPL-3.0。",
+  "packages": [
+    {
+      "id": "com.johndie.pulloverpro",
+      "name": "侧边悬浮应用专业版 · 重力切边测试版",
+      "version": "1.1.2.2",
+      "author": "c1d3r, Jond_ie",
+      "description": "将第二个应用浮在正在使用的应用上方。按住把手从最近应用或收藏中选择。原作 c1d3r。 新增重力感应自动切换左右侧、灵敏度及防抖（真机待验证）。",
+      "section": "系统",
+      "only": "bar",
+      "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.johndie.pulloverpro.png",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/pullover-gravity/package.json",
+      "sha256": "c4e923bd1748a5fa655fb067cbf73cdf2ca97d74c98d4d5d19e283b0cb415f4e",
+      "size": 46677
+    }
+  ]
+}
