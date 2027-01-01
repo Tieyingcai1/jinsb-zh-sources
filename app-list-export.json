@@ -1,0 +1,40 @@
+{
+  "name": "ty1nc · 应用清单导出",
+  "description": "读取本机应用名称与 Bundle ID；不联网，不改桌面。",
+  "packages": [
+    {
+      "id": "com.ty1nc.applistexport",
+      "name": "应用清单导出器",
+      "version": "1.0.0",
+      "author": "ty1nc",
+      "description": "一次性导出已安装应用名称及 Bundle ID，仅写入 Jinsb 日志及可选剪贴板，不进行联网。",
+      "section": "实用工具",
+      "prefs": [
+        {
+          "key": "instructions",
+          "title": "打开「立即导出」后执行一次；若尚未注入，请点 Inject。结果可粘贴或在日志中查看。",
+          "kind": "note"
+        },
+        {
+          "key": "includeSystem",
+          "title": "包含系统应用（可能包含隐藏项目）",
+          "kind": "switch",
+          "default": false
+        },
+        {
+          "key": "copyClipboard",
+          "title": "复制结果到剪贴板",
+          "kind": "switch",
+          "default": true
+        },
+        {
+          "key": "exportNow",
+          "title": "立即导出（一次）",
+          "kind": "switch",
+          "default": false
+        }
+      ],
+      "script": "// App List Exporter — one-shot, local-only. No hooks, no network requests.\n(function () {\n  var running = false, active = true;\n  function isOn(key) { var v = pref(key); return v === true || v === 1 || v === \"1\"; }\n  function clean(s) { return String(s == null ? \"\" : s).replace(/[\\r\\n\\t]+/g, \" \").trim(); }\n  function exportList() {\n    var workspaceClass = cls(\"LSApplicationWorkspace\");\n    if (!workspaceClass) throw new Error(\"当前系统没有应用清单接口\");\n    var workspace = workspaceClass.defaultWorkspace();\n    if (!workspace) throw new Error(\"无法获取应用清单\");\n    var list = workspace.allInstalledApplications();\n    if (!list) throw new Error(\"系统未返回应用列表\");\n    var records = [], seen = Object.create(null);\n    var count = Array.isArray(list) ? list.length : Number(list.count());\n    if (!isFinite(count) || count < 0 || count > 10000) throw new Error(\"应用列表格式异常\");\n    for (var i = 0; i < count; i++) {\n      var app = Array.isArray(list) ? list[i] : list.objectAtIndex_(i);\n      if (!app) continue;\n      var kind = clean(app.applicationType());\n      if (kind !== \"User\" && !(isOn(\"includeSystem\") && kind === \"System\")) continue;\n      var id = clean(app.applicationIdentifier());\n      if (!/^[A-Za-z0-9_-]+(?:\\.[A-Za-z0-9_-]+)+$/.test(id) || seen[id.toLowerCase()]) continue;\n      seen[id.toLowerCase()] = true;\n      var name = clean(app.localizedName()) || id;\n      records.push({name: name, id: id, kind: kind});\n    }\n    records.sort(function(a,b){return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);});\n    if (!records.length) { log(\"[应用清单] 未读取到应用。请确认 Jinsb 注入已完成。\"); return; }\n    var lines = records.map(function(a){return a.name + \"\\t\" + a.id;});\n    var output = lines.join(\"\\n\");\n    log(\"[应用清单] BEGIN \" + records.length);\n    lines.forEach(function(line){log(\"[应用清单] \" + line);});\n    log(\"[应用清单] END\");\n    if (isOn(\"copyClipboard\")) {\n      try {\n        var pb = cls(\"UIPasteboard\");\n        if (!pb) throw new Error(\"剪贴板不可用\");\n        var general = pb.generalPasteboard();\n        if (!general) throw new Error(\"剪贴板不可用\");\n        general.setString_(output);\n        log(\"[应用清单] 已复制 \" + records.length + \" 条到剪贴板\");\n      } catch(e) { log(\"[应用清单] 复制失败，请导出 Jinsb 日志：\" + String(e)); }\n    }\n  }\n  function maybeExport() {\n    if (!active || running || !isOn(\"exportNow\")) return;\n    running = true;\n    try { exportList(); }\n    catch(e) { log(\"[应用清单] 导出失败：\" + String(e)); }\n    finally { try { setPref(\"exportNow\", false); } catch(e) {} running = false; }\n  }\n  onPrefs(maybeExport);\n  onSwitch(function(on){active = !!on; if (active) maybeExport();});\n  maybeExport();\n})();"
+    }
+  ]
+}
