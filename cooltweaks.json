@@ -1,0 +1,127 @@
+{
+  "name": "jxyytf CoolTweaks（简体中文）",
+  "description": "jxyytf 的 10 款 jinsb 插件简体中文版（保留原作者署名与原功能）。",
+  "packages": [
+    {
+      "id": "com.jxyytf.edgeglow",
+      "name": "屏幕边缘流光 · Edge Glow",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "接收通知、充电、低电量或新歌曲播放时，沿屏幕边缘显示流动光效。",
+      "section": "系统",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.edgeglow-1.0.1.json",
+      "sha256": "29e9b96c5be8e82fa49781b302630bc7b50d6ee1b5daf6d720ec283a19daf266",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.edgeglow.png",
+      "size": 15689
+    },
+    {
+      "id": "com.jxyytf.iconchanger",
+      "name": "应用图标更换 · Icon Changer",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "将任意照片设为应用图标：长按应用，选择「更换图标」并选取照片。无需 Bundle ID，支持一键恢复原图标。",
+      "section": "主屏幕",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.iconchanger-1.0.1.json",
+      "sha256": "f03ef03c45777a50dbc7103df66ab6ef44b0d5bce7fbddfc0ed605ea5a6dc964",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.iconchanger.png",
+      "size": 8365
+    },
+    {
+      "id": "com.jxyytf.lagoon",
+      "name": "灵动岛通知动效 · Lagoon",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "通知从灵动岛展开，采用与应用颜色匹配的液态玻璃效果。",
+      "section": "系统",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.lagoon-1.0.1.json",
+      "sha256": "f1cddb8c9b1e82cd6158ca2e86b8e2dfe19377919b44b62e7051d9783c561c88",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.lagoon.png",
+      "size": 25433
+    },
+    {
+      "id": "com.jxyytf.locationtoggle",
+      "name": "定位服务快捷开关 · Location Toggle",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "在控制中心一键开启或关闭定位服务。",
+      "section": "控制中心",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.locationtoggle-1.0.1.json",
+      "sha256": "fc7da10240923de3ad7a6214c3dcfd8975e13a7d7ff15b1af5f9dffe2fe4a970",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.locationtoggle.png",
+      "size": 8598
+    },
+    {
+      "id": "com.34306.lockhtml",
+      "name": "HTML 动态壁纸 · LockHTML Reborn",
+      "version": "1.3.1",
+      "author": "jxyytf",
+      "description": "在锁屏后方显示实时网页或 HTML 动画。支持内置动画或自定义网址（托管网页、着色器、CodePen）。显示在壁纸上方、时钟与通知下方。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.34306.lockhtml-1.3.1.json",
+      "sha256": "e69f9a0e5048b8b048005c4c6503c899bd445d93571214c891660f764791adb9",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.34306.lockhtml.png",
+      "size": 9932
+    },
+    {
+      "id": "com.jxyytf.shortlook",
+      "name": "锁屏通知光效 · ShortLook Reborn",
+      "version": "1.1.1",
+      "author": "jxyytf",
+      "description": "像 Apple Watch 一样点亮锁屏，显示大图标或发送者照片、名称及与应用颜色匹配的光效。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.shortlook-1.1.1.json",
+      "sha256": "1b87d98d1bf720e7d9737030edd87964eb4caecdd8f116c9d3563e13fc33dfdb",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.shortlook.png",
+      "size": 19770
+    },
+    {
+      "id": "com.jxyytf.slidetounlock",
+      "name": "滑动解锁 · Slide to Unlock",
+      "version": "1.1.1",
+      "author": "jxyytf",
+      "description": "恢复经典锁屏滑动解锁样式，支持玻璃、经典及纯文字，可自定义文字和颜色。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.slidetounlock-1.1.1.json",
+      "sha256": "5a4f4b0fef9d78d0546c68f2fcd55182dadbc806ab073a2a741a900c033a2c9b",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.slidetounlock.png",
+      "size": 54560
+    },
+    {
+      "id": "com.34306.videolockscreen",
+      "name": "视频锁屏壁纸 · VideoLockscreen",
+      "version": "1.8.1",
+      "author": "jxyytf",
+      "description": "在锁屏后方循环播放视频。在「文件」的 jinsb 文件夹保存 lockscreen.mov 或 lockscreen.mp4。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.34306.videolockscreen-1.8.1.json",
+      "sha256": "7f71c4b7a254236c0981a09dc2a70ba8f2565e82631e2f196c6f04e83bb9c551",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.34306.videolockscreen.png",
+      "size": 12525
+    },
+    {
+      "id": "com.jxyytf.volumebar",
+      "name": "音量条美化 · Volume Bar",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "自定义 iOS 音量条颜色、形状及显示位置，保留拖动调节功能。",
+      "section": "系统",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.volumebar-1.0.1.json",
+      "sha256": "6a5122908212df90e6f197a4e356e4da85ebb052ee3f2792197782da185b64da",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.volumebar.png",
+      "size": 12528
+    },
+    {
+      "id": "com.jxyytf.zeppelin",
+      "name": "状态栏个性化 · Zeppelin Reborn",
+      "version": "1.1.1",
+      "author": "jxyytf",
+      "description": "在时钟旁显示自定义文字或表情，设置渐变状态栏，并可将信号格替换为爱心、星星或圆点。",
+      "section": "系统",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.zeppelin-1.1.1.json",
+      "sha256": "dee447d84bacd3f87132f8f716251b7972f903fe385dd9e6fedba3635c3df593",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.zeppelin.png",
+      "size": 22285
+    }
+  ],
+  "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icon.png"
+}
