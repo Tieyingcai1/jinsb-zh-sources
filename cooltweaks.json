@@ -1,18 +1,54 @@
 {
   "name": "jxyytf CoolTweaks（简体中文）",
-  "description": "jxyytf 的 10 款 jinsb 插件简体中文版（保留原作者署名与原功能）。",
+  "description": "jxyytf 的 jinsb 插件合集（简体中文），共 14 个插件。",
   "packages": [
+    {
+      "id": "com.jxyytf.axon27",
+      "name": "锁屏通知分组 · Axon27",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "在锁屏时钟下方按应用排列通知图标。点击某个应用，仅查看该应用的通知，再次点击恢复全部通知。灵感来自 Nepeta 的 Axon。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.axon27-1.0.1.json",
+      "sha256": "6f000808ffd66b90a73dfcba5eb8fe7b4fb506787a67b143dd7d20aaad0c5b87",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.axon27.png",
+      "size": 18063
+    },
+    {
+      "id": "com.jxyytf.barmoji",
+      "name": "键盘表情栏 · Barmoji Reborn",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "在键盘下方空白区域显示一排表情，点击即可输入。需要较新版本的 jinsb，并开启「退出 jinsb 后继续运行」。",
+      "section": "键盘",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.barmoji-1.0.1.json",
+      "sha256": "c8bda8f9ae278a4927ada960a5f1f8dce99c7b8bab7633ab70b6dac6b711b186",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.barmoji.png",
+      "size": 20696
+    },
+    {
+      "id": "com.jxyytf.carriername",
+      "name": "运营商名称自定义 · Carrier Name",
+      "version": "1.0.1",
+      "author": "jxyytf",
+      "description": "在锁屏和控制中心用自定义文字替代系统运营商名称。",
+      "section": "状态栏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.carriername-1.0.1.json",
+      "sha256": "c48b51d3cbef7ffe33b27847f91ca12cffe257bc4e4e9c3533fcb365fda575d9",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.carriername.png",
+      "size": 4644
+    },
     {
       "id": "com.jxyytf.edgeglow",
       "name": "屏幕边缘流光 · Edge Glow",
-      "version": "1.0.1",
+      "version": "1.1.1",
       "author": "jxyytf",
       "description": "接收通知、充电、低电量或新歌曲播放时，沿屏幕边缘显示流动光效。",
       "section": "系统",
-      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.edgeglow-1.0.1.json",
-      "sha256": "29e9b96c5be8e82fa49781b302630bc7b50d6ee1b5daf6d720ec283a19daf266",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.edgeglow-1.1.1.json",
+      "sha256": "a0f0a9f9fd56447ea67a53637ee7e8cd80a236056bef5760735877bb76fa2faf",
       "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.edgeglow.png",
-      "size": 15689
+      "size": 16687
     },
     {
       "id": "com.jxyytf.iconchanger",
@@ -29,14 +65,26 @@
     {
       "id": "com.jxyytf.lagoon",
       "name": "灵动岛通知动效 · Lagoon",
+      "version": "1.1.1",
+      "author": "jxyytf",
+      "description": "通知以与应用颜色匹配的液态玻璃效果从灵动岛展开，点击可查看完整内容。",
+      "section": "系统",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.lagoon-1.1.1.json",
+      "sha256": "c0560b0a810cb8d7eea136737700b8c55a074b4d4975b14f3291841905ce1e38",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.lagoon.png",
+      "size": 39299
+    },
+    {
+      "id": "com.jxyytf.lastlook",
+      "name": "极简息屏 · LastLook Reborn",
       "version": "1.0.1",
       "author": "jxyytf",
-      "description": "通知从灵动岛展开，采用与应用颜色匹配的液态玻璃效果。",
-      "section": "系统",
-      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.lagoon-1.0.1.json",
-      "sha256": "f1cddb8c9b1e82cd6158ca2e86b8e2dfe19377919b44b62e7051d9783c561c88",
-      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.lagoon.png",
-      "size": 25433
+      "description": "锁定 iPhone 后屏幕变黑，仅显示时间和错过通知的应用。可显示数秒或持续显示。",
+      "section": "锁屏",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.lastlook-1.0.1.json",
+      "sha256": "0e6574d55c7a4131a0129502783b27fcc05db05e4ce97dc4b85e265ce5192ce0",
+      "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.lastlook.png",
+      "size": 24048
     },
     {
       "id": "com.jxyytf.locationtoggle",
@@ -65,14 +113,14 @@
     {
       "id": "com.jxyytf.shortlook",
       "name": "锁屏通知光效 · ShortLook Reborn",
-      "version": "1.1.1",
+      "version": "1.2.1",
       "author": "jxyytf",
       "description": "像 Apple Watch 一样点亮锁屏，显示大图标或发送者照片、名称及与应用颜色匹配的光效。",
       "section": "锁屏",
-      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.shortlook-1.1.1.json",
-      "sha256": "1b87d98d1bf720e7d9737030edd87964eb4caecdd8f116c9d3563e13fc33dfdb",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.shortlook-1.2.1.json",
+      "sha256": "86bff4fcecc04ddb538ec07443a4c69bcc54371107cf0ca4f970ded11d95a893",
       "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.shortlook.png",
-      "size": 19770
+      "size": 22671
     },
     {
       "id": "com.jxyytf.slidetounlock",
@@ -113,14 +161,14 @@
     {
       "id": "com.jxyytf.zeppelin",
       "name": "状态栏个性化 · Zeppelin Reborn",
-      "version": "1.1.1",
+      "version": "1.2.1",
       "author": "jxyytf",
       "description": "在时钟旁显示自定义文字或表情，设置渐变状态栏，并可将信号格替换为爱心、星星或圆点。",
       "section": "系统",
-      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.zeppelin-1.1.1.json",
-      "sha256": "dee447d84bacd3f87132f8f716251b7972f903fe385dd9e6fedba3635c3df593",
+      "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/cooltweaks-com.jxyytf.zeppelin-1.2.1.json",
+      "sha256": "54696e9c7a12c79d0209b5b058506e3772ade47b3ce6dfde7542dd747332bd9b",
       "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icons/com.jxyytf.zeppelin.png",
-      "size": 22285
+      "size": 23179
     }
   ],
   "icon": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/icon.png"
