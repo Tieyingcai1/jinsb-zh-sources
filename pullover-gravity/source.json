@@ -5,15 +5,15 @@
     {
       "id": "com.johndie.pulloverpro",
       "name": "侧边悬浮应用专业版 · 重力切边",
-      "version": "1.1.2.4",
+      "version": "1.1.2.5",
       "author": "c1d3r, Jond_ie",
-      "description": "侧边悬浮应用，支持正向重力切边、双传感器自动回退，并可自由调整悬浮图标大小、横纵内边距和背景不透明度。",
+      "description": "侧边悬浮应用，支持正向/反向重力切边、双传感器自动回退，并可自由调整悬浮图标大小、横纵内边距和背景不透明度。",
       "section": "系统",
       "only": "bar",
       "icon": "https://minhdepzai11200-hash.github.io/John-Herry-Repo/icons/com.johndie.pulloverpro.png",
       "file": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/pullover-gravity/package.json",
-      "sha256": "892dd10fcf8eb5c9ab82c825db524c454cae000f4e507c0df0bbf8a9b5bb1c32",
-      "size": 51285
+      "sha256": "0b0fbc5ea811037d4e6f01668709bdb6dca9346ad9dd462624b4421fc7013699",
+      "size": 51989
     }
   ]
 }
